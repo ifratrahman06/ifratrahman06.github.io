@@ -1,0 +1,11 @@
+# https://ifratrahman06.vercel.app
+# Allow all crawlers to index every page
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://ifratrahman06.vercel.app/sitemap.xml
+
+# Host
+Host: https://ifratrahman06.vercel.app
